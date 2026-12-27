@@ -10,7 +10,7 @@ pipeline {
     environment {
         appVersion = '' // this will become global, we can use across pipeline
         region = 'us-east-1'
-        account_id = '655431895664'
+        account_id = '170010888296'
         project = 'roboshop'
         environment = 'dev'
         component = 'frontend'
